@@ -1,0 +1,3 @@
+#!/bin/sh
+# A server error on purpose (getnereus/nereus#2308): the scene counts the 5xx the edge gateway sees.
+printf 'Status: 500 Internal Server Error\r\nContent-Type: text/plain\r\n\r\nfail on purpose\n'
